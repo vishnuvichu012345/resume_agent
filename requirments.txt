@@ -1,0 +1,8 @@
+pdfplumber
+docx2txt
+spacy
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+python-multipart
